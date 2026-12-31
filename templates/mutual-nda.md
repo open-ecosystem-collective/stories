@@ -26,7 +26,7 @@ for the Ecosystem Success Story about **[project]** ("the Story").
 
 **8. Duration.** [three] years from signing. Either of us can stop sharing at any time.
 
-**9. Nothing else.** No exclusivity, no obligation to share anything, no obligation to publish. Either of us stays free to work with anyone, competitors included.
+**9. Nothing else.** No exclusivity, no obligation to share anything, no obligation to publish. Either of us stays free to work with anyone.
 
 **10. Law.** [Governing law]. Place of jurisdiction: [place].
 
