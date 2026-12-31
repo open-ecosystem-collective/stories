@@ -39,6 +39,8 @@ The version in this repository is the canonical one. It names who wrote it and w
 
 One publication package, split equally across all parties, the customer included. Payable only on publication. Equal, not proportionate: proportionate money would buy proportionate weight, and that's what this format removes.
 
+Every publication is different. A package can cost from CHF 2,000 to 15,000.
+
 Media (print and online) is optional.
 
 ## Not legally checked
