@@ -1,20 +1,20 @@
-# Mutual NDA for an Open Ecosystem Success Story
+# Mutual NDA for an Ecosystem Success Story
 
-A very basic template. Fill in the brackets, check it against your own law, and have it reviewed if it matters to you. It isn't legal advice.
+A very basic template. It hasn't been checked by a lawyer, and it isn't legal advice. If you use it, you do so on your own responsibility. Fill in the brackets and have it checked against your own law. If your lawyer improves it, we'd love the contribution.
 
-Every party of a Story signs the same version with the author.
+Every party of a Story signs the same version with the author. The NDA is between the author and each party, not between the parties. That's why the shared document is only opened to a party once it has signed (point 3).
 
 ---
 
 Between **[Author: name, legal entity, address]** ("the Author")
 and **[Party: name, legal entity, address]** ("the Party")
-for the Open Ecosystem Success Story about **[project]** ("the Story").
+for the Ecosystem Success Story about **[project]** ("the Story").
 
 **1. Purpose.** We share information so the Story can be researched, written and published. Publishing it is the goal of this agreement.
 
-**2. What's confidential.** Non-public information one of us marks as confidential when sharing it, or confirms as confidential in writing within 14 days. Nothing else. That we're working on the Story together is not confidential.
+**2. What's confidential.** Two things: non-public information one of us marks as confidential when sharing it, or confirms as confidential in writing within 14 days; and everything in the shared document (point 3). Nothing else. That we're working on the Story together is not confidential.
 
-**3. The shared document.** The Story is written in one shared document that every party of the Story can read and write into. What any party writes there is confidential for everyone until the Story is published.
+**3. The shared document.** The Story is written in one shared document that every party of the Story can read and write into. The Author opens it only to parties that have signed this same agreement with the Author. Everything in it, including what other parties wrote, is confidential until the Story is published. The Party treats what other parties wrote there as the Author's confidential information. The Party is not bound to the other parties by this agreement, and they are not bound to the Party.
 
 **4. How we handle it.** Only for the purpose above. Protected as carefully as our own. Shared only with humans who need it and are bound to the same terms.
 
