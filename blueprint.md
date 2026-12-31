@@ -65,6 +65,8 @@ If the Story doesn't publish, say so openly, without naming anybody.
 
 One publication package, split equally across all parties, the customer included. Payable only on publication. Equal, not proportionate: proportionate money would buy proportionate weight, and that's what this format removes.
 
+Every publication is different. A package can cost from CHF 2,000 to 15,000.
+
 ## Lessons from the first run
 
 1. **At least two months for text and quotes.** One month wasn't enough to clear legal, marketing and a budget holder.
