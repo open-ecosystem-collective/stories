@@ -1,6 +1,6 @@
-# Prompts for an Open Ecosystem Success Story
+# Prompts for an Ecosystem Success Story
 
-The prompts for researching and drafting an Open Ecosystem Success Story. As few as possible, as many as needed: one context block and eight prompts.
+The prompts for researching and drafting an Ecosystem Success Story. As few as possible, as many as needed: one context block and eight prompts.
 
 They were rebuilt after the first run, from what that run needed. They aren't a transcript of the original sessions. They work with any capable AI assistant.
 
@@ -14,15 +14,15 @@ Everything here is CC BY-SA 4.0.
 
 One shared document that every party was able to write into. The author writes the base story, and every party rewrites its own section and adds its own quote in that same document. Nobody gets a finished text to nod through.
 
-Every Story publishes on the same three channels:
+Every Story publishes on the blog and on GitHub. Media is optional:
 
-- **Blog:** as an Open Ecosystem Success Story
+- **Blog:** as an Ecosystem Success Story
 - **GitHub:** in the Open Ecosystem Collective repository, the canonical version
-- **Media:** print and online
+- **Media:** print and online, optional
 
 All or nothing holds for the channels too. Every party approves every channel, or the Story doesn't publish anywhere. No channel goes live with a smaller group of parties.
 
-The approvals live in the same document: a channel approval table at the end, where every party approves every channel itself. Everybody sees who approved what, and what's still open. The signed Publication Consent stays the binding record. Every author brings their own; this repository doesn't provide one.
+The approvals live in the same document: a channel approval table at the end, where every party approves every channel itself. Everybody sees who approved what, and what's still open. The signed Publication Consent stays the binding record. Every author brings their own; use the [checklist](../templates/publication-consent-checklist.md) to make sure it covers everything.
 
 Which provider hosts the shared document is decided by the author and the customer together. The prompts don't assume one.
 
@@ -52,15 +52,15 @@ Which provider hosts the shared document is decided by the author and the custom
 ## Context block
 
 ```
-You're helping me write an Open Ecosystem Success Story: a joint case study,
+You're helping me write an Ecosystem Success Story: a joint case study,
 written in one shared document that every party writes into, and published
 only when every company that built the project has approved it.
 
 Project: {what was built and for whom, in one or two sentences}
 Customer: {the end customer the project was built for}
 Parties: {every company involved, one line each on its role}
-Channels: blog (Open Ecosystem Success Story), GitHub (Open Ecosystem
-Collective repository), media print and online ({name of the medium})
+Channels: blog (Ecosystem Success Story), GitHub (Open Ecosystem
+Collective repository), media print and online ({name of the medium}, or "no media")
 Language: {language of the Story}
 
 Rules for everything you write in this Story:
@@ -105,7 +105,7 @@ The map goes out with the ask. It's what a party gets back for its time before i
 
 ```
 Write the base story from the sources and the map, using this template:
-{Story template}
+{Story template: paste templates/story-template.md}
 
 It goes into a shared document where every party will rewrite its own part.
 - Give every party its own clearly marked section of comparable weight.
@@ -116,10 +116,12 @@ It goes into a shared document where every party will rewrite its own part.
 - Keep every [CHECK] visible.
 - End with a channel approval table: one row per party, one column each
   for blog, GitHub, media print and media online, every cell empty.
+  If no media is used, leave the media columns out.
   Each party fills in its own row with its name, the date
   and "approved" or "not approved". Nobody fills in a row for
-  anybody else. Above the table, one line: the Story publishes only when
-  every cell says approved.
+  anybody else. Above the table, two lines: the Story publishes only when
+  every cell says approved, and everything published is under
+  CC BY-SA 4.0, so anyone may use and adapt it with credit.
 ```
 
 ---
@@ -140,7 +142,7 @@ Quote the line and suggest a fix. Don't rewrite the draft.
 
 ## 4. Customer check
 
-The project belongs to the customer before it belongs to anybody's story. The customer sees the base story first, checks it's complete and decides whether the project can become an Open Ecosystem Success Story. If the customer says no, the Story stops here, and no partner was ever bothered.
+The project belongs to the customer before it belongs to anybody's story. The customer sees the base story first, checks it's complete and decides whether the project can become an Ecosystem Success Story. If the customer says no, the Story stops here, and no partner was ever bothered.
 
 ```
 Draft a mail from me to {named contact at the customer}, with the base story
@@ -149,7 +151,7 @@ and the map attached.
 It asks the customer to decide within two weeks, and to:
 - check the story is complete: every partner who contributed is in the map,
   and nothing important is missing or wrong,
-- approve the use of the project for an Open Ecosystem Success Story,
+- approve the use of the project for an Ecosystem Success Story,
 - agree with me where the shared document will live, so every party
   can write into it,
 - become the first contact to the partners, by sending them a short
@@ -175,7 +177,7 @@ Written in the customer's voice, signed by {name, role at the customer}.
 
 It says:
 - the customer has read the base story and approved telling the project
-  as an Open Ecosystem Success Story,
+  as an Ecosystem Success Story,
 - who the author is and that the author will contact them directly
   in the next days with the draft and everything needed to decide,
 - that taking part is voluntary, and that saying no has no effect at all
@@ -199,13 +201,16 @@ Its first lines say a no is welcome, and ask for it within two weeks.
 It explains all or nothing as a property of the format, not a demand,
 and that it holds for every channel too.
 It says the base story was drafted with AI.
+It says the published Story is under CC BY-SA 4.0.
 It asks the reader to forward it if it reached the wrong person.
 
 The brief holds: the map, the link to the shared document, the one rule,
 the timeline (two weeks to decide, at least two months for text and quotes),
 how to write into the shared document (your own section, your own quote
 and your own row in the channel approval table, nothing else),
-the cost model, the channels, the named contact.
+the cost model, the channels, the licence (CC BY-SA 4.0: anyone may use
+and adapt the published Story with credit, and it can't be taken back),
+the named contact.
 Write it for the human who has to take this into a budget meeting.
 ```
 
