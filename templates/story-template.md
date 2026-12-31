@@ -58,7 +58,7 @@ The public traces the base story was built from.
 
 The Story publishes only when every cell says approved. Everything published is under CC BY-SA 4.0: anyone may use and adapt it, with credit.
 
-Media is optional. If the parties chose no media, delete the two media columns.
+Media is optional. If no media is used, delete the two media columns.
 
 Each party fills in its own row: name, date and "approved" or "not approved". Nobody fills in a row for anybody else.
 
