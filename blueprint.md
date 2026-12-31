@@ -1,6 +1,6 @@
-# The Open Ecosystem Success Story
+# The Ecosystem Success Story
 
-**Blueprint v1.1** · Open Ecosystem Collective · CC BY-SA 4.0
+**Blueprint v1.2** · Open Ecosystem Collective · CC BY-SA 4.0
 
 ---
 
@@ -15,6 +15,8 @@ A conventional success story names the companies with a marketing budget. This o
 **All or nothing.** The Story publishes only if every party agrees, to the Story and to every channel. One no ends it everywhere.
 
 The rule is a property of the format, never a personal demand from the author. Everything else is self-accountability, and nothing else is enforced.
+
+Why so strict? A Story with one company missing is just a normal success story again, and it shows only part of the project. And if one party can be left out, every party can be, and then nobody can trust the format.
 
 ## When a project qualifies
 
@@ -34,11 +36,12 @@ The rule is a property of the format, never a personal demand from the author. E
 ## Artefacts
 
 - **The map:** every party, what it delivered, who worked with whom. Handed over before anybody is asked for anything.
-- **The base story:** written first, at the author's own risk.
+- **The base story:** written first, at the author's own risk. A [story template](templates/story-template.md) is in this repository.
 - **The shared document:** one document every party writes into. The author and the customer choose where it lives.
 - **The channel approval table:** at the end of the shared document. One row per party, filled in by that party only.
-- **The NDA and the publication consent:** identical for every party of one Story. Every author brings their own. A [basic NDA template](templates/mutual-nda.md) is in this repository.
-- **The channels:** blog (as an Open Ecosystem Success Story), GitHub (in this repository, the canonical version), media (print and online).
+- **The NDA and the publication consent:** identical for every party of one Story. Every author brings their own. A [basic NDA template](templates/mutual-nda.md) and a [checklist for the consent](templates/publication-consent-checklist.md) are in this repository. Neither has been checked by a lawyer.
+- **The licence:** every published Story is under CC BY-SA 4.0. Every party is told so in the ask, in the approval table and in the consent.
+- **The channels:** blog (as an Ecosystem Success Story), GitHub (in this repository, the canonical version), media (print and online), optional.
 
 ## Process
 
@@ -67,7 +70,7 @@ One publication package, split equally across all parties, the customer included
 1. **At least two months for text and quotes.** One month wasn't enough to clear legal, marketing and a budget holder.
 2. **Maximum two weeks for a no.** A no is free on day one and total on the last day. Say it early: you're not being difficult, you're being cheap to work with.
 3. **The customer goes first.** Partners answer their customer, not an author they don't know.
-4. **Hand over the map before asking.** An ecosystem that can't see itself can't value what it's asked to join.
+4. **The map alone isn't enough.** Show every partner what's in it for him.
 5. **Send the ask to a named person with authority.** A joint document that lands at legal as a risk gets a no by default.
 
 ## What must not happen
