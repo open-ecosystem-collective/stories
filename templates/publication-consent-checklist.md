@@ -9,7 +9,7 @@ Every party of one Story signs the same version.
 - [ ] The Story: title, and the version of the shared document it refers to (date or version number)
 - [ ] The party: legal entity, and the named person who signs for it, with their role
 - [ ] The author
-- [ ] Every channel: blog, GitHub (this repository), and media print and online if the parties chose them, each with its name
+- [ ] Every channel: blog, GitHub (this repository), and media print and online if they are used, each with its name
 
 ## The party confirms
 
@@ -25,8 +25,6 @@ Every party of one Story signs the same version.
 
 - [ ] All or nothing: the Story publishes only once every party has signed. The signatures can come on different days. The publication is on every channel on the same day
 - [ ] A shortened version for a medium comes back for approval as a new text
-- [ ] Until publication, the party can still say no, and then the Story doesn't publish anywhere
-- [ ] After publication, nothing is changed without the approval of every party, except obvious typos
 - [ ] Silence never counts as consent
 - [ ] Email counts as writing
 
